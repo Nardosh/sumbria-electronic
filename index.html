@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sumbria Electronics | Best Electronics Store in Kathua</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Sumbria Electronics - Best electronics showroom in Kathua. Mobiles, Laptops, TVs, Refrigerators at best prices with EMI available.">
+
+    <meta name="keywords"
+        content="Electronics store Kathua, TV shop Kathua, Laptop store Kathua, Best electronics showroom">
+
+    <meta property="og:title" content="Sumbria Electronics - Best Electronics Store in Kathua">
+    <meta property="og:description" content="Latest Mobiles, TVs & Appliances at Best Prices. Easy EMI Available.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/hero.jpg">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon.png">
+
+</head>
+<a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank">
+    💬
+</a>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <p>Call Now: <span class="dynamic-phone"></span> | Open 9AM - 9PM | Kathua, J&K</p>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">Sumbria Electronics</div>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Brands</a>
+            <a href="#">Offers</a>
+            <a href="#">Contact</a>
+        </nav>
+        <button id="adminLoginBtn" class="admin-btn">Admin</button>
+
+        <div class="menu-toggle" id="menuToggle">&#9776;</div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Latest Electronics at Best Prices in Kathua</h1>
+            <p>Mobiles, Laptops, TV, Appliances & More</p>
+            <a href="#" class="btn">Explore Products</a>
+        </div>
+    </section>
+
+    <div class="offer-strip">
+        🔥 Festive Sale: Up to 40% OFF on Smart TVs & Laptops | Easy EMI Available
+    </div>
+
+    <!-- Categories -->
+    <section class="categories animate">
+        <h2>Shop By Category</h2>
+        <div class="category-grid">
+            <div class="category-card">Mobiles</div>
+            <div class="category-card">Laptops</div>
+            <div class="category-card">Television</div>
+            <div class="category-card">Refrigerators</div>
+            <div class="category-card">Washing Machines</div>
+            <div class="category-card">Accessories</div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+
+
+    <section class="featured animate">
+        <h2>Featured Products</h2>
+        <div class="product-search">
+            <input type="text" id="searchInput" placeholder="Search products...">
+        </div>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="tv">TV</button>
+            <button class="filter-btn" data-filter="laptop">Laptop</button>
+            <button class="filter-btn" data-filter="appliance">Appliances</button>
+        </div>
+        <div class="product-grid" id="productGrid">
+
+        </div>
+    </section>
+
+    <!--Why Us -->
+    <section class="why-us animate">
+        <h2>Why Choose Sumbria Electronics?</h2>
+        <div class="why-grid">
+            <div>✔ Genuine Products</div>
+            <div>✔ Best Price Guarantee</div>
+            <div>✔ Easy EMI Available</div>
+            <div>✔ Warranty Support</div>
+        </div>
+    </section>
+
+    <!-- Brands  -->
+    <section class="brands animate">
+        <h2>Authorized Brands</h2>
+        <div class="brand-grid">
+            <div class="brand-item">Samsung</div>
+            <div class="brand-item">LG</div>
+            <div class="brand-item">Sony</div>
+            <div class="brand-item">Dell</div>
+            <div class="brand-item">HP</div>
+            <div class="brand-item">Whirlpool</div>
+        </div>
+    </section>
+
+    <!-- testimonials -->
+    <section class="testimonials animate">
+        <h2>What Our Customers Say</h2>
+        <div class="testimonial-container">
+            <div class="testimonial active">
+                <p>"Best electronics showroom in Kathua. Genuine products and great service."</p>
+                <h4>- Rahul Sharma</h4>
+            </div>
+            <div class="testimonial">
+                <p>"Affordable prices and quick support. Highly recommended!"</p>
+                <h4>- Aman Verma</h4>
+            </div>
+            <div class="testimonial">
+                <p>"Got my laptop at the best price. Smooth buying experience."</p>
+                <h4>- Neha Gupta</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- adminpanel -->
+
+    <div id="adminPanel">
+
+        <h3>Add Product</h3>
+
+        <input id="pTitle" placeholder="Product Title">
+        <input id="pPrice" placeholder="Price">
+        <input id="pOldPrice" placeholder="Old Price">
+        <!-- <input id="pImage" placeholder="Image URL"> -->
+        <input type="file" id="pImage">
+        <img id="imagePreview" style="width:80px;margin-top:10px;">
+        <select id="pStock">
+            <option value="in">In Stock</option>
+            <option value="out">Out of Stock</option>
+        </select>
+
+        <select id="pCategory">
+            <option value="tv">TV</option>
+            <option value="laptop">Laptop</option>
+            <option value="appliance">Appliance</option>
+        </select>
+
+        <button id="addProductBtn">Add Product</button>
+
+    </div>
+
+    <!-- admin login -->
+
+    <div id="loginModal">
+
+        <div class="login-box">
+
+            <h3>Admin Login</h3>
+
+            <input type="password" id="adminPassword" placeholder="Enter password">
+
+            <button id="loginBtn">Login</button>
+
+        </div>
+
+    </div>
+
+    <!-- contact -->
+    <section class="contact animate">
+        <h2>Visit Our Store</h2>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <p><strong>Address:</strong> Main Market, Kathua, J&K</p>
+                <p><strong>Phone:</strong> <span class="dynamic-phone"></span></p>
+                <p><strong>Email:</strong> info@sumbriaelectronics.com</p>
+            </div>
+            <div class="map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d53917.37835611396!2d75.44537954863281!3d32.36994080000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391c71d3ac71ea85%3A0x6bed78e2805a204!2sKohli%20Electronics!5e0!3m2!1sen!2sin!4v1772557287026!5m2!1sen!2sin"
+                    width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- <footer class="footer">
+        <p>© 2026 Sumbria Electronics | All Rights Reserved</p>
+    </footer> -->
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h3>Sumbria Electronics</h3>
+                <p>Your trusted electronics partner in Kathua.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <p>Home</p>
+                <p>Products</p>
+                <p>Contact</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p><span class="dynamic-phone"></span></p>
+                <p>Main Market, Kathua</p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Sumbria Electronics | All Rights Reserved</p>
+    </footer>
+
+    <div class="mobile-cta">
+        <a href="tel:+919876543210">📞 Call Now</a>
+        <a href="https://wa.me/919876543210">💬 WhatsApp</a>
+    </div>
+
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p>Contact us for more details and best price.</p>
+        </div>
+    </div>
+
+    <!-- JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+
+    <script src="js/config.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+
+    <!-- <script src="https://cdn.jsdelivr.net/npm/sortablejs@latest/Sortable.min.js"></script> -->
+</body>
+
+</html>
